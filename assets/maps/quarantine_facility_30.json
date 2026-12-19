@@ -4,44 +4,395 @@
   "height": 2557.2,
   "coordinate_system": "source HTML canvas pixels; origin top-left",
   "bands": [
-    {"zone":"dead","x":22,"width":658},
-    {"zone":"dead","x":724,"width":658},
-    {"zone":"wall","x":1427,"width":754},
-    {"zone":"survivor","x":2224,"width":658},
-    {"zone":"survivor","x":2927,"width":658},
-    {"zone":"survivor","x":3629,"width":708}
+    {
+      "zone": "dead",
+      "x": 22,
+      "width": 658
+    },
+    {
+      "zone": "dead",
+      "x": 724,
+      "width": 658
+    },
+    {
+      "zone": "wall",
+      "x": 1427,
+      "width": 754
+    },
+    {
+      "zone": "survivor",
+      "x": 2224,
+      "width": 658
+    },
+    {
+      "zone": "survivor",
+      "x": 2927,
+      "width": 658
+    },
+    {
+      "zone": "survivor",
+      "x": 3629,
+      "width": 708
+    }
   ],
   "rooms": [
-    {"id":23,"name":"Infected Ward","x":44,"y":167,"width":614,"height":410,"zone":"dead","flags":["zombie"]},
-    {"id":15,"name":"Containment Lab","x":44,"y":620,"width":614,"height":410,"zone":"dead","flags":["zombie"]},
-    {"id":5,"name":"Workshop","x":44,"y":1074,"width":614,"height":410,"zone":"dead","flags":[]},
-    {"id":20,"name":"Ventilation Plant","x":44,"y":1527,"width":614,"height":410,"zone":"dead","flags":[]},
-    {"id":18,"name":"Generator Room","x":44,"y":1981,"width":614,"height":410,"zone":"dead","flags":[]},
-    {"id":1,"name":"Infirmary Ward","x":746,"y":44,"width":614,"height":410,"zone":"dead","flags":[]},
-    {"id":9,"name":"Cell Block","x":812,"y":498,"width":482,"height":522,"zone":"dead","flags":[]},
-    {"id":17,"name":"Warehouse","x":788,"y":1063,"width":532,"height":473,"zone":"dead","flags":["loot"]},
-    {"id":11,"name":"Transformer Room","x":791,"y":1580,"width":525,"height":480,"zone":"dead","flags":[]},
-    {"id":30,"name":"Decontamination","x":746,"y":2104,"width":614,"height":410,"zone":"dead","flags":[]},
-    {"id":2,"name":"Quarantine Checkpoint","x":1449,"y":73,"width":710,"height":355,"zone":"wall","flags":[]},
-    {"id":24,"name":"Dividing Wall","x":1449,"y":472,"width":710,"height":355,"zone":"wall","flags":["objective"]},
-    {"id":13,"name":"Crossroads","x":1553,"y":871,"width":502,"height":502,"zone":"wall","flags":[]},
-    {"id":27,"name":"Service Corridor","x":1599,"y":1416,"width":410,"height":614,"zone":"wall","flags":[]},
-    {"id":8,"name":"Loading Bay","x":1496,"y":2075,"width":614,"height":410,"zone":"wall","flags":["exit"]},
-    {"id":14,"name":"Barracks","x":2246,"y":167,"width":614,"height":410,"zone":"survivor","flags":["survivor"]},
-    {"id":6,"name":"Mess Hall","x":2246,"y":620,"width":614,"height":410,"zone":"survivor","flags":[]},
-    {"id":3,"name":"Medical Supply","x":2246,"y":1074,"width":614,"height":410,"zone":"survivor","flags":["loot"]},
-    {"id":19,"name":"Intensive Care","x":2246,"y":1527,"width":614,"height":410,"zone":"survivor","flags":[]},
-    {"id":4,"name":"Supply Depot","x":2246,"y":1981,"width":614,"height":410,"zone":"survivor","flags":["loot"]},
-    {"id":0,"name":"Command Deck","x":2976,"y":127,"width":561,"height":449,"zone":"survivor","flags":[]},
-    {"id":16,"name":"Security Control","x":2949,"y":620,"width":614,"height":410,"zone":"survivor","flags":[]},
-    {"id":7,"name":"Communications","x":2949,"y":1074,"width":614,"height":410,"zone":"survivor","flags":["objective"]},
-    {"id":22,"name":"Armory Storage","x":2949,"y":1527,"width":614,"height":410,"zone":"survivor","flags":["loot"]},
-    {"id":21,"name":"Server Room","x":2976,"y":1981,"width":561,"height":449,"zone":"survivor","flags":["objective"]},
-    {"id":26,"name":"Research Lab","x":3676,"y":79,"width":614,"height":410,"zone":"survivor","flags":[]},
-    {"id":25,"name":"Water Treatment","x":3676,"y":533,"width":614,"height":410,"zone":"survivor","flags":[]},
-    {"id":29,"name":"Laundry","x":3651,"y":987,"width":664,"height":379,"zone":"survivor","flags":[]},
-    {"id":10,"name":"Power Control","x":3676,"y":1410,"width":614,"height":410,"zone":"survivor","flags":["objective"]},
-    {"id":12,"name":"Airlock Hall","x":3778,"y":1863,"width":410,"height":614,"zone":"survivor","flags":[]}
+    {
+      "id": 23,
+      "name": "Infected Ward",
+      "x": 44,
+      "y": 167,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [
+        "zombie"
+      ],
+      "source_asset": "file_00000000d630820ba414b2e2eba1eae7.png"
+    },
+    {
+      "id": 15,
+      "name": "Containment Lab",
+      "x": 44,
+      "y": 620,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [
+        "zombie"
+      ],
+      "source_asset": "file_00000000aed08210a944a8ed2da95837.png"
+    },
+    {
+      "id": 5,
+      "name": "Workshop",
+      "x": 44,
+      "y": 1074,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_0000000046a88230b2c31cf775f9571a.png"
+    },
+    {
+      "id": 20,
+      "name": "Ventilation Plant",
+      "x": 44,
+      "y": 1527,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_00000000c2bc81f8874076bfa6a5b676.png"
+    },
+    {
+      "id": 18,
+      "name": "Generator Room",
+      "x": 44,
+      "y": 1981,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_00000000bba4820b92943b77665036a8.png"
+    },
+    {
+      "id": 1,
+      "name": "Infirmary Ward",
+      "x": 746,
+      "y": 44,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_000000001b90820bb2e99500824cebe9.png"
+    },
+    {
+      "id": 9,
+      "name": "Cell Block",
+      "x": 812,
+      "y": 498,
+      "width": 482,
+      "height": 522,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_0000000089348210845d6c543cbb3c22.png"
+    },
+    {
+      "id": 17,
+      "name": "Warehouse",
+      "x": 788,
+      "y": 1063,
+      "width": 532,
+      "height": 473,
+      "zone": "dead",
+      "flags": [
+        "loot"
+      ],
+      "source_asset": "file_00000000b73082109787c18f9941fa26.png"
+    },
+    {
+      "id": 11,
+      "name": "Transformer Room",
+      "x": 791,
+      "y": 1580,
+      "width": 525,
+      "height": 480,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_000000008cb88210acca8b66b77556db.png"
+    },
+    {
+      "id": 30,
+      "name": "Decontamination",
+      "x": 746,
+      "y": 2104,
+      "width": 614,
+      "height": 410,
+      "zone": "dead",
+      "flags": [],
+      "source_asset": "file_00000000fe308210a9f52175d552ca9b.png"
+    },
+    {
+      "id": 2,
+      "name": "Quarantine Checkpoint",
+      "x": 1449,
+      "y": 73,
+      "width": 710,
+      "height": 355,
+      "zone": "wall",
+      "flags": [],
+      "source_asset": "file_0000000024cc820b8331303c7200caf0.png"
+    },
+    {
+      "id": 24,
+      "name": "Dividing Wall",
+      "x": 1449,
+      "y": 472,
+      "width": 710,
+      "height": 355,
+      "zone": "wall",
+      "flags": [
+        "objective"
+      ],
+      "source_asset": "file_00000000eb4882108e9b4889e6d7228b.png"
+    },
+    {
+      "id": 13,
+      "name": "Crossroads",
+      "x": 1553,
+      "y": 871,
+      "width": 502,
+      "height": 502,
+      "zone": "wall",
+      "flags": [],
+      "source_asset": "file_00000000a28c81f8af49576980b3ca6c.png"
+    },
+    {
+      "id": 27,
+      "name": "Service Corridor",
+      "x": 1599,
+      "y": 1416,
+      "width": 410,
+      "height": 614,
+      "zone": "wall",
+      "flags": [],
+      "source_asset": "file_00000000f22c8210b205758866cb8593.png"
+    },
+    {
+      "id": 8,
+      "name": "Loading Bay",
+      "x": 1496,
+      "y": 2075,
+      "width": 614,
+      "height": 410,
+      "zone": "wall",
+      "flags": [
+        "exit"
+      ],
+      "source_asset": "file_0000000088fc82109ba53ddc9b782238.png"
+    },
+    {
+      "id": 14,
+      "name": "Barracks",
+      "x": 2246,
+      "y": 167,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "survivor"
+      ],
+      "source_asset": "file_00000000ad9c820baed0fef3fcd773e3.png"
+    },
+    {
+      "id": 6,
+      "name": "Mess Hall",
+      "x": 2246,
+      "y": 620,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_000000004ef4820bbe8a8eaac19f61d0.png"
+    },
+    {
+      "id": 3,
+      "name": "Medical Supply",
+      "x": 2246,
+      "y": 1074,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "loot"
+      ],
+      "source_asset": "file_0000000036b08210af86b7e4a52e0f6e.png"
+    },
+    {
+      "id": 19,
+      "name": "Intensive Care",
+      "x": 2246,
+      "y": 1527,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_00000000bee08210a2a1e4da45f182b8.png"
+    },
+    {
+      "id": 4,
+      "name": "Supply Depot",
+      "x": 2246,
+      "y": 1981,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "loot"
+      ],
+      "source_asset": "file_00000000408082109fd195dd74f002f3.png"
+    },
+    {
+      "id": 0,
+      "name": "Command Deck",
+      "x": 2976,
+      "y": 127,
+      "width": 561,
+      "height": 449,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_0000000010d88210843c54b89504822c.png"
+    },
+    {
+      "id": 16,
+      "name": "Security Control",
+      "x": 2949,
+      "y": 620,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_00000000b2f88210b119f24d49def6fd.png"
+    },
+    {
+      "id": 7,
+      "name": "Communications",
+      "x": 2949,
+      "y": 1074,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "objective"
+      ],
+      "source_asset": "file_0000000058b48210a416c883ba51aff7.png"
+    },
+    {
+      "id": 22,
+      "name": "Armory Storage",
+      "x": 2949,
+      "y": 1527,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "loot"
+      ],
+      "source_asset": "file_00000000cedc8210a5517c5880468593.png"
+    },
+    {
+      "id": 21,
+      "name": "Server Room",
+      "x": 2976,
+      "y": 1981,
+      "width": 561,
+      "height": 449,
+      "zone": "survivor",
+      "flags": [
+        "objective"
+      ],
+      "source_asset": "file_00000000c95c8210a5078f8b79813421.png"
+    },
+    {
+      "id": 26,
+      "name": "Research Lab",
+      "x": 3676,
+      "y": 79,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_00000000f0f08210b4ca8a5c8a75239d.png"
+    },
+    {
+      "id": 25,
+      "name": "Water Treatment",
+      "x": 3676,
+      "y": 533,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_00000000ecbc8211a26d82524ce88cc3.png"
+    },
+    {
+      "id": 29,
+      "name": "Laundry",
+      "x": 3651,
+      "y": 987,
+      "width": 664,
+      "height": 379,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_00000000fb84820b8885ad2269fee9ec.png"
+    },
+    {
+      "id": 10,
+      "name": "Power Control",
+      "x": 3676,
+      "y": 1410,
+      "width": 614,
+      "height": 410,
+      "zone": "survivor",
+      "flags": [
+        "objective"
+      ],
+      "source_asset": "file_000000008b28821093fd5be98eef3f20.png"
+    },
+    {
+      "id": 12,
+      "name": "Airlock Hall",
+      "x": 3778,
+      "y": 1863,
+      "width": 410,
+      "height": 614,
+      "zone": "survivor",
+      "flags": [],
+      "source_asset": "file_0000000098ac82108d2ac5b535a8e9d0.png"
+    }
   ],
-  "asset_status": "room artwork is embedded in the source HTML and the separate 31-PNG archive; source image-to-room correspondence has not yet been imported into this repository"
+  "asset_status": "room artwork is embedded in the source HTML and the separate 31-PNG archive; source image-to-room correspondence has not yet been imported into this repository",
+  "unassigned_archive_asset": "file_00000000f5ac8210800f3b63c423ad8e.png",
+  "unassigned_archive_asset_note": "Composite artwork containing Sections 31-39; not one of the 30 HTML room panels.",
+  "asset_match_method": "Each embedded JPEG from the HTML was compared against the 31 supplied PNGs after normalization; 30 unique near-exact matches were found."
 }
