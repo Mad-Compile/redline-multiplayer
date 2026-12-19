@@ -33,3 +33,12 @@ def test_quarantine_map_rejects_out_of_bounds_rooms():
         assert "outside source canvas" in str(exc)
     else:
         raise AssertionError("out-of-bounds room was accepted")
+
+
+def test_quarantine_map_has_one_unique_supplied_image_per_room():
+    layout = load_quarantine_facility()
+    images = [room.get("source_asset") for room in layout["rooms"]]
+    assert len(images) == 30
+    assert all(images)
+    assert len(set(images)) == 30
+    assert layout["unassigned_archive_asset"].endswith(".png")
